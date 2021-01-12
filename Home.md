@@ -1,4 +1,3 @@
-Welcome to the oop_py_ex3 wiki!
 Class NodeData:
 This class represents the vertices of the array. Each vertex has : key ,info, tag ,position ,weight and tag
 
